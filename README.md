@@ -35,6 +35,12 @@ A web portal for running school exams, practice sessions and performance analysi
 - Optional provisional score shown after submit, per exam
 - Lesson notes: teachers paste or upload the note they taught from, and the system drafts the model answer and marking scheme for theory questions. The teacher checks and edits the draft
 - AI marking check: a button in Account tests that the AI service is connected
+- Bulk upload of students and teachers from Word, CSV or pasted text, with a check screen before saving
+- Department packs for SS 1 to SS 3: a core pack plus Science, Art, Commerce or custom packs set each student's subjects
+- Randomizer: each student gets their own question order and A to D option order, and teachers can add up to 4 alternative versions of any question so neighbours sit different questions. Switches are under Exam rules
+- Results: filter by class and subject, download for Excel (CSV), class broadsheet, and print or save as PDF
+- Activity log of important school actions, shown under Account
+- Security: scores cannot be edited by school administrators, wrong-PIN guessing is limited per device, new PINs have 6 digits
 - Administrators can extend time, issue 15-minute quick codes, rename or archive classes and subjects, and tick subjects and classes for each teacher
 
 ## Who can do what
