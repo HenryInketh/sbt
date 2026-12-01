@@ -42,6 +42,7 @@ A web portal for running school exams, practice sessions and performance analysi
 - Activity log of important school actions, shown under Account
 - Security: scores cannot be edited by school administrators, wrong-PIN guessing is limited per device, new PINs have 6 digits
 - Allow retake: a recorded, reason-required action (up to 2 per student per exam). The original attempt is archived, never deleted
+- Design: cream and purple theme with a light and dark mode switch (remembered on each device), a purple sidebar dashboard for schools, and summary tiles on the Profile tab
 - Administrators can extend time, issue 15-minute quick codes, rename or archive classes and subjects, and tick subjects and classes for each teacher
 
 ## Who can do what
