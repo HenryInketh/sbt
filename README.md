@@ -43,6 +43,7 @@ A web portal for running school exams, practice sessions and performance analysi
 - Security: scores cannot be edited by school administrators, wrong-PIN guessing is limited per device, new PINs have 6 digits
 - Allow retake: a recorded, reason-required action (up to 2 per student per exam). The original attempt is archived, never deleted
 - Design: cream and purple theme with a light and dark mode switch (remembered on each device), a purple sidebar dashboard for schools, and summary tiles on the Profile tab
+- Paper types: after the teacher sends the questions, the admin builds 1 to 4 balanced types (A to D) of any size, then suggests seating across one or more labs so no two neighbours share a type. Students see their type, lab and seat on screen
 - Administrators can extend time, issue 15-minute quick codes, rename or archive classes and subjects, and tick subjects and classes for each teacher
 
 ## Who can do what
