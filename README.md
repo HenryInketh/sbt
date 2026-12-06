@@ -44,6 +44,7 @@ A web portal for running school exams, practice sessions and performance analysi
 - Allow retake: a recorded, reason-required action (up to 2 per student per exam). The original attempt is archived, never deleted
 - Design: cream and purple theme with a light and dark mode switch (remembered on each device), a purple sidebar dashboard for schools, and summary tiles on the Profile tab
 - Paper types: after the teacher sends the questions, the admin builds 1 to 4 balanced types (A to D) of any size, then suggests seating across one or more labs so no two neighbours share a type. Students see their type, lab and seat on screen
+- Student codes: every student has one 8-character code for all their exams in a term. Entry is school code plus student code. Codes are made, renewed per term, printed as cards, and reset one at a time from the Students tab
 - Administrators can extend time, issue 15-minute quick codes, rename or archive classes and subjects, and tick subjects and classes for each teacher
 
 ## Who can do what
