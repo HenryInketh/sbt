@@ -33,8 +33,7 @@ A web portal for running school exams, practice sessions and performance analysi
 - Optional scientific calculator, switched on per subject
 - Page-leave limit per exam (warns, counts, then submits automatically)
 - Optional provisional score shown after submit, per exam
-- Lesson notes: teachers paste or upload the note they taught from, and the system drafts the model answer and marking scheme for theory questions. The teacher checks and edits the draft
-- AI marking check: a button in Account tests that the AI service is connected
+- Theory marking workflow: objective and fill-in questions are scored automatically. After the exam closes, the school sends the theory answers to the teacher (WhatsApp message with the teacher's link), optionally sharing each student's CBT score. The teacher marks on their link, or prints the answers (print or save as PDF), marks offline and enters the marks, with an optional comment per answer, then sends the marks back. Marks are then locked, and results can only be published after that. The school can reopen marking. The AI features are switched off with one setting, `AI_ON`, in `index.html`
 - Bulk upload of students and teachers from Word, CSV or pasted text, with a check screen before saving
 - Department packs for SS 1 to SS 3: a core pack plus Science, Art, Commerce or custom packs set each student's subjects
 - Randomizer: each student gets their own question order and A to D option order, and teachers can add up to 4 alternative versions of any question so neighbours sit different questions. Switches are under Exam rules
